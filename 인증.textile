@@ -1,4 +1,4 @@
 스프링 세션의 다중 인스턴스 사용시 처리방법
-Spring security를 사용하고 Redis를 scale out을 할 수 있다
+Spring security를 사용하고 Redis를 scale out을 할 수 있다.
 [Scaling out with Spring Session](https://blog.jayway.com/2015/05/31/scaling-out-with-spring-session/)
 [Spring Security](https://velog.io/@minholee_93/Spring-Security-JWT-Security-Spring-Boot-10)
